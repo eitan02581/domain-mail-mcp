@@ -1,0 +1,68 @@
+{
+  "name": "domain-mail-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for domain & email intelligence: SPF/DKIM/DMARC/MX audits, email validation & disposable detection, RDAP/WHOIS, DNS and security headers. 13 tools for Claude Desktop, Cursor, Windsurf, Cline and n8n, billed via your RapidAPI key.",
+  "type": "module",
+  "main": "lib/index.js",
+  "bin": {
+    "domain-mail-mcp": "lib/index.js"
+  },
+  "files": [
+    "lib",
+    "README.md",
+    "LICENSE",
+    "glama.json",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x lib/index.js",
+    "prepack": "npm run build",
+    "start": "node lib/index.js",
+    "test": "npm run build && node --test test/mcp.test.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "windsurf",
+    "cline",
+    "n8n",
+    "spf",
+    "dkim",
+    "dmarc",
+    "email-validation",
+    "disposable-email",
+    "rdap",
+    "whois",
+    "dns",
+    "security-headers",
+    "rapidapi",
+    "domain-intelligence",
+    "deliverability"
+  ],
+  "license": "MIT",
+  "author": "Eitan Elnekave",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eitan02581/domain-mail-mcp.git"
+  },
+  "homepage": "https://github.com/eitan02581/domain-mail-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/eitan02581/domain-mail-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "io.github.eitan02581/domain-mail-mcp",
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
