@@ -2,6 +2,7 @@
 
 **Give your AI agent instant domain & email intelligence: SPF/DKIM/DMARC/MX deliverability audits with copy-paste DNS fixes, email validation with disposable & typo detection, and RDAP/WHOIS, DNS & security-header intel, all in one MCP server.**
 
+[![eitan02581/domain-mail-mcp MCP server](https://glama.ai/mcp/servers/eitan02581/domain-mail-mcp/badges/score.svg)](https://glama.ai/mcp/servers/eitan02581/domain-mail-mcp)
 [![MCP](https://img.shields.io/badge/MCP-stdio-blue)](https://modelcontextprotocol.io)
 [![Tools](https://img.shields.io/badge/tools-13-success)](#tools)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
@@ -9,6 +10,10 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-ESM-3178c6)](https://www.typescriptlang.org)
 
 Works with **Claude Desktop, Cursor, Windsurf, Cline, n8n** and any MCP client that supports stdio servers. Every tool is read-only (DNS, RDAP and HTTP header lookups only) and answers in tens to a few hundred milliseconds from Cloudflare's edge.
+
+## Glama listing
+
+[domain-mail-mcp on Glama](https://glama.ai/mcp/servers/eitan02581/domain-mail-mcp) lets you browse the server's 13 tools, check its quality score, and try it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
 
 ## Why
 
