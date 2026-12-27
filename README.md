@@ -8,6 +8,8 @@
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-ESM-3178c6)](https://www.typescriptlang.org)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-eitan02581-domain-mail-mcp-f7e3a760/badge.svg)](https://www.tensorblock.co/mcp/servers/github-eitan02581-domain-mail-mcp-f7e3a760)
+
 
 Works with **Claude Desktop, Cursor, Windsurf, Cline, n8n** and any MCP client that supports stdio servers. Every tool is read-only (DNS, RDAP and HTTP header lookups only) and answers in tens to a few hundred milliseconds from Cloudflare's edge.
 
